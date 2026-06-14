@@ -1,0 +1,24 @@
+{
+  "id": "b1c2d3e4-f5a6-4b7c-8d9e-0f1a2b3c4d5e",
+  "name": "HDEV_TRANSFER_PROJECT_v1",
+  "publisher": "HESHAM_RAFAT_DEV",
+  "version": "1.0.0.0",
+  "brief": "Display Some Columns in Transfer Orders",
+  "description": "Developed by IT - Hesham Rafat - Display Some Columns in Transfer Orders in List and Report",
+  "runtime": "13.0",
+  "dependencies": [],
+  "screenshots": [],
+  "platform": "26.0.0.0",
+  "application": "26.0.0.0",
+  "idRanges": [
+    {
+      "from": 50100,
+      "to": 50200
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  }
+}
